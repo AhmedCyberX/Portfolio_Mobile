@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmed Ali - Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h1>Ahmed Ali <span>👨‍💻</span></h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="home-section">
+    <div class="home-content">
+      <h1 class="intro">Hi, I am</h1>
+      <h2 class="name">Ahmed Ali</h2>
+      <h3 class="role">
+        <span class="white">And I'm a</span> 
+        <span class="blue"> Junior Cyber Security |<br>Penetration Tester 🔐</span>
+      </h3>
+      <p class="quote">"Think like a hacker, act like a defender."</p>
+      <div class="social-links">
+        <a href="https://wa.me/201068293751" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.facebook.com/ahmedali.elmasry.520" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.linkedin.com/in/ahmed-aliahmed" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://www.instagram.com/ahmed_aboali__" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="home-image">
+      <img src="images/your-photo.jpg" alt="Ahmed Ali">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="about-image">
+      <img src="images/about-photo.jpg" alt="About Ahmed Ali">
+    </div>
+    <div class="about-content">
+      <h2>About <span>Me</span></h2>
+      <p class="headline">
+        Learning Ethical Hacking & Network Security | TryHackMe Learner 🔐
+      </p>
+      <p class="bio">
+        My name is Ahmed Ali. I'm currently studying at the Faculty of Science, Suez University, Department of Computer Science 
+        I have a strong passion for programming,Data Analysis and cybersecurity. I started working on myself by 
+        taking online and offline courses in the field of them. Over time, I focused on 
+        becoming a professional penetration tester who can detect and defend against any type of 
+        attack, and knows how to deal with hackers effectively.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section">
+    <h2><span class="white">My</span> <span class="blue">Skills</span></h2>
+    <div class="skills-grid">
+      <div class="skill-card"><i class="fas fa-bug"></i><h3>Penetration Testing</h3><p>Nmap Scanning | Vulnerability Enumeration | Exploit Validation | Web App Testing | Metasploit | Reporting</p></div>
+      <div class="skill-card"><i class="fab fa-linux"></i><h3>Linux</h3><p>Linux CLI  | Service Management | Bash Scripting | Security Tools</p></div>
+      <div class="skill-card"><i class="fas fa-user-secret"></i><h3>Ethical Hacking</h3><p>Scanning | FTP Misconfigurations | Social Engineering</p></div>
+      <div class="skill-card"><i class="fas fa-shield-alt"></i><h3>Cyber Security</h3><p>Network Security | Credential Attacks | Active Directory</p></div>
+      <div class="skill-card"><i class="fas fa-network-wired"></i><h3>Networking</h3><p>Network Scanning | Wireshark | Packet Analysis</p></div>
+      <div class="skill-card"><i class="fas fa-chart-line"></i><h3>Data Analysis</h3><p>Data Cleaning | Exploratory Data Analysis | Excel | Power BI & Data Visualization | SQL | Analytical & Critical Thinking</p></div>
+    </div>
+  </section>
+
+  <!-- Certificates Section -->
+  <section id="certificates" class="skills-section">
+    <h2><span class="white">My</span> <span class="blue">Certificates</span></h2>
+    <div class="skills-grid">
+      <div class="skill-card certificate-card"><img src="images/certificate1.jpg" alt="Certificate 1"></div>
+      <div class="skill-card certificate-card"><img src="images/certificate2.jpg" alt="Certificate 2"></div>
+      <div class="skill-card certificate-card"><img src="images/certificate3.jpg" alt="Certificate 3"></div>
+      <div class="skill-card certificate-card"><img src="images/certificate4.jpg" alt="Certificate 4"></div>
+    </div>
+  </section>
+
+  <!-- Certificate Modal -->
+  <div class="certificate-modal" id="certificateModal">
+    <img src="" alt="Certificate">
+  </div>
+
+ <!-- Projects Section -->
+<section id="projects" class="skills-section" style="padding-top: 300px; padding-bottom: 400px;">
+  <h2><span class="white">My</span> <span class="blue">Projects</span></h2>
+  <p class="soon-text">SOON</p>
+</section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <h2><span class="white">Contact</span> <span class="blue">Me</span></h2>
+    <div class="contact-container">
+      <div class="contact-form">
+        <h3><i class="fas fa-envelope"></i> Send me a message</h3>
+        <form action="https://formspree.io/f/mdklypol" method="POST">
+          <input type="text" name="name" placeholder="Full Name" required>
+          <input type="email" name="email" placeholder="Email Address" required>
+          <input type="text" name="phone" placeholder="Mobile Number">
+          <input type="text" name="subject" placeholder="Subject">
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+      <div class="contact-info">
+        <h3><i class="fas fa-address-book"></i> Contact Information</h3>
+        <div class="info-item"><i class="fas fa-envelope"></i><span>Email: ugfoybbfd@gmail.com</span></div>
+        <hr>
+        <div class="info-item"><i class="fas fa-phone"></i><span>Phone: 01068293751</span></div>
+        <hr>
+        <div class="info-item"><i class="fas fa-map-marker-alt"></i><span>Location: Sharkia, KafrSaker</span></div>
+        <div class="social-links-contact">
+          <a href="https://wa.me/201068293751" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://www.facebook.com/ahmedali.elmasry.520" target="_blank"><i class="fab fa-facebook"></i></a>
+          <a href="https://www.linkedin.com/in/ahmed-aliahmed" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://www.instagram.com/ahmed_aboali__" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
